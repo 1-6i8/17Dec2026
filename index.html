@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e9ddc5">
+  <title>Dear aom</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Dancing+Script:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <main class="scene">
+    <div class="paper-grain" aria-hidden="true"></div>
+
+    <!-- Envelope -->
+    <section class="intro" id="intro" aria-label="A sealed letter">
+
+      <p class="eyebrow">สวัสดีจร้</p>
+      <h1>✦ Gift for you na ✦</h1>
+      <p class="intro-note"></p>
+
+      <div class="envelope-wrap">
+        <div class="envelope" id="envelope">
+
+          <div class="envelope-back"></div>
+
+          <article class="letter-preview" aria-hidden="true">
+            <p class="preview-to"></p>
+            <p class="preview-line"></p>
+          </article>
+
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+
+          <button class="wax-seal" id="openButton" type="button" aria-label="Open the letter">
+            <span>✦</span>
+          </button>
+
+        </div>
+      </div>
+
+      <!-- Flower Burst -->
+
+      <p class="date-stamp">i hope you enjoy</p>
+
+    </section>
+    <div class="flower-burst" id="flowerBurst" aria-hidden="true"></div>
+
+    <!-- Letter -->
+    <section class="letter-view" id="letterView" aria-label="Birthday letter" hidden>
+
+      <article class="letter-paper">
+
+        <div class="letter-topline">
+          <span></span>
+          <span class="tiny-star">✦</span>
+        </div>
+
+        <p class="letter-date">17 December 2026</p>
+
+        <p class="salutation">Dear miss Aom.</p>
+
+        <div class="letter-body">
+          สวัสดีนะออม สุขสันต์วันเกิดด้วยนะ ขอให้ออม enjoy กับของขวัญชิ้นเล็กๆของเปานะ <br>ขอให้ออมได้เกรด A
+          เยอะๆ ได้กินของอร่อยในทุกวัน สุขภาพแข็งแรงตลอดไป <br> เปาดีใจที่ได้รู้จักออมนะะ รักในตัวของตัวเองเยอะๆ :)
+        </div>
+
+        <p class="closing">Best wishes</p>
+        <p class="signature">Pao.</p>
+
+        <div class="letter-footer">
+          <span></span>
+          <span>♥</span>
+          <span></span>
+        </div>
+
+        <!-- Continue Button -->
+        <button class="next-button" id="nextButton" type="button" aria-label="Continue">
+          ➜
+        </button>
+
+      </article>
+    </section>
+
+    <!-- Make a Wish -->
+    <section class="wish-view" id="wishView" hidden>
+      <div class="wish-content">
+        <p>
+          ฉันอวยพรให้ออมแล้ว อยากให้ออมอวยพรให้ตัวเองบ้าง<br>
+          ปรารถนาอะไรก็ขอให้ทำให้สำเร็จ เป็นกำลังใจให้คับ
+        <p>
+          <button class="wish-button" id="wishButton" type="button">
+            Continue. 
+          </button>
+      </div>
+
+    </section>
+
+    <!-- Birthday Surprise -->
+    <section class="surprise-view" id="surpriseView" hidden aria-label="Birthday surprise">
+
+      <div class="celebration-backdrop" aria-hidden="true"></div>
+      <div class="ribbon-field" id="ribbonField" aria-hidden="true"></div>
+      <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+      <div class="surprise-content">
+
+        <p class="eyebrow"></p>
+        <h2></h2>
+
+        <p class="surprise-message"></p>
+
+
+        <div class="birthday-cake">
+          <div class="cake-stage" id="cake-stage" role="button" tabindex="0" aria-label="คลิกที่เค้กเพื่อเป่าเทียน">
+
+            <div class="stand-floor-shadow"></div>
+            <div class="stand-foot"></div>
+            <div class="stand-stem"></div>
+            <div class="stand-platter"></div>
+            <div class="lace-doily" id="lace-doily">
+              <div class="lace-doily-inner"></div>
+            </div>
+            <div class="cake-base-contact"></div>
+
+
+            <div class="cake-wall"></div>
+            <div class="cake-top"></div>
+
+
+            <div class="satin-ribbon"></div>
+            <div class="ribbon-bow left">
+              <div class="bow-tail-l"></div>
+              <div class="bow-tail-r"></div>
+              <div class="bow-loop-l"></div>
+              <div class="bow-loop-r"></div>
+              <div class="bow-knot"></div>
+            </div>
+            <div class="ribbon-bow right">
+              <div class="bow-tail-l"></div>
+              <div class="bow-tail-r"></div>
+              <div class="bow-loop-l"></div>
+              <div class="bow-loop-r"></div>
+              <div class="bow-knot"></div>
+            </div>
+
+            <div class="candle left">
+              <div class="candle-shadow"></div>
+              <div class="candle-collar"></div>
+              <div class="candle-body">
+                <div class="candle-soot"></div>
+              </div>
+              <div class="candle-wick"></div>
+              <div class="wick-ember"></div>
+              <div class="flame-wrap">
+                <div class="flame-halo"></div>
+                <div class="flame-drop">
+                  <div class="flame-core"></div>
+                </div>
+              </div>
+              <div class="smoke-trail s1"></div>
+              <div class="smoke-trail s2"></div>
+            </div>
+
+            <div class="candle center">
+              <div class="candle-shadow"></div>
+              <div class="candle-collar"></div>
+              <div class="candle-body">
+                <div class="candle-soot"></div>
+              </div>
+              <div class="candle-wick"></div>
+              <div class="wick-ember"></div>
+              <div class="flame-wrap">
+                <div class="flame-halo"></div>
+                <div class="flame-drop">
+                  <div class="flame-core"></div>
+                </div>
+              </div>
+              <div class="smoke-trail s1"></div>
+              <div class="smoke-trail s2"></div>
+            </div>
+
+            <div class="candle right">
+              <div class="candle-shadow"></div>
+              <div class="candle-collar"></div>
+              <div class="candle-body">
+                <div class="candle-soot"></div>
+              </div>
+              <div class="candle-wick"></div>
+              <div class="wick-ember"></div>
+              <div class="flame-wrap">
+                <div class="flame-halo"></div>
+                <div class="flame-drop">
+                  <div class="flame-core"></div>
+                </div>
+              </div>
+              <div class="smoke-trail s1"></div>
+              <div class="smoke-trail s2"></div>
+            </div>
+          </div>
+        </div>
+
+        <p class="final-note"></p>
+
+        <button class="continue-button" id="nextPhotoButton" type="button">
+          Continue.
+        </button>
+
+      </div>
+    </section>
+    <!-- Photo and Message -->
+    <section id="memoryView" class="memory-view" hidden>
+      <div id="memoryIntro" class="memory-intro">
+        <p class="memory-intro-text">ทำไมออมควรภูมิใจในตัวของตัวเอง</p>
+      </div>
+
+      <div id="memoryLayout" class="memory-layout" hidden>
+
+        <div class="memory-photo-wrap">
+          <img src="assets/images/aom1.jpg" class="memory-photo" />
+        </div>
+
+        <div class="memory-text"></div>
+
+    </section>
+  </main>
+</body>
+
+</html>
